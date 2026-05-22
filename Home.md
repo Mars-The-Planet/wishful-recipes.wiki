@@ -4,7 +4,7 @@ This fully configurable mod adds a bunch of recipes that should have already bee
 
 To learn how to configure my mods made with Deimos, [check out this page](https://github.com/Mars-The-Planet/Deimos/wiki/How-to-configure-mods-made-with-Deimos). After editing the config, do not forget to rejoin the world or restart the server.
 
-**Check out the rest of this wiki to learn the specifics of each feature and their config options** 
+**Check out the rest of this wiki to learn the specifics of each feature and its config options** 
 
 [Dynamically Generated Recipes](https://github.com/Mars-The-Planet/wishful-recipes/wiki/Dynamically-Generated-Recipes)
 
