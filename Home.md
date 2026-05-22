@@ -6,10 +6,10 @@ To learn how to configure my mods made with Deimos, [check out this page](https:
 
 **Check out the rest of this wiki to learn the specifics of each feature and their config options** 
 
-[Backported Recipes](https://github.com/Mars-The-Planet/wishful-recipes/wiki/Backported-Recipes)
+[Dynamically Generated Recipes](https://github.com/Mars-The-Planet/wishful-recipes/wiki/Dynamically-Generated-Recipes)
 
 [Blasting Recipes](https://github.com/Mars-The-Planet/wishful-recipes/wiki/Blasting-recipes)
 
-[Dynamically Generated Recipes](https://github.com/Mars-The-Planet/wishful-recipes/wiki/Dynamically-Generated-Recipes)
+[Backported Recipes](https://github.com/Mars-The-Planet/wishful-recipes/wiki/Backported-Recipes)
 
 [Miscellaneous Features](https://github.com/Mars-The-Planet/wishful-recipes/wiki/Miscellaneous-Features)
