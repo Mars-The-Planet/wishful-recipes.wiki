@@ -4,7 +4,7 @@ You do not need to list out which items these recipes should take in the mod can
 
 Automatically generates shapeless recipes that convert two same slabs into their full block variant.
 
-**Config Options:**
+**Config options:**
 
 **`slabs_to_blocks_enable`** - turns on and off this feature, by default set to `true`
 
@@ -17,7 +17,7 @@ Automatically generates shapeless recipes that convert two same slabs into their
 
 Adds 2x2 stairs crafting recipe usable right from your inventory. The stair yield from this recipe is set by deafult to match the stair yield you get from using the stonecutter
 
-**Config Options:**
+**Config options:**
 
 **`better_stairs_crafting_enable`** - turns on and off this feature, by default set to `true`
 
@@ -30,7 +30,7 @@ Adds 2x2 stairs crafting recipe usable right from your inventory. The stair yiel
 
 Automatically generates recipes that convert stair blocks into their full block variants.
 
-**Config Options:**
+**Config options:**
 
 **`stairs_to_blocks_enable`** - turns on and off this feature, by default set to `true`
 
@@ -43,7 +43,7 @@ Automatically generates recipes that convert stair blocks into their full block 
 
 Automatically generates recipes that convert wall blocks into their full block variants.
 
-**Config Options:**
+**Config options:**
 
 **`walls_to_blocks_enable`** - turns on and off this feature, by default set to `true`
 
@@ -56,7 +56,7 @@ Automatically generates recipes that convert wall blocks into their full block v
 
 Dynamicly generates blasting and smelting recipes for full blocks of raw metals.
 
-**Config Options:**
+**Config options:**
 
 **`blasting_raw_metal_blocks_enable`** - turns on and off generating blasting recipes for raw metal blocks, by default set to `true`
 
