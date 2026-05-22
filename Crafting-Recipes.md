@@ -2,7 +2,7 @@
 
 Automatically generates shapeless recipes that convert two same slabs into their full block variant.
 
-#### Config Options:
+**Config Options:**
 
 **`slabs_to_blocks_enable`** - turns on and off this feature, by default set to `true`
 
@@ -15,7 +15,7 @@ Automatically generates shapeless recipes that convert two same slabs into their
 
 Adds 2x2 stairs crafting recipe usable right from your inventory. The stair yield from this recipe is set by deafult to match the stair yield you get from using the stonecutter
 
-#### Config Options:
+**Config Options:**
 
 **`better_stairs_crafting_enable`** - turns on and off this feature, by default set to `true`
 
@@ -28,7 +28,7 @@ Adds 2x2 stairs crafting recipe usable right from your inventory. The stair yiel
 
 Automatically generates recipes that convert stair blocks into their full block variants.
 
-#### Config Options:
+**Config Options:**
 
 **`stairs_to_blocks_enable`** - turns on and off this feature, by default set to `true`
 
@@ -41,7 +41,7 @@ Automatically generates recipes that convert stair blocks into their full block 
 
 Automatically generates recipes that convert wall blocks into their full block variants.
 
-#### Config Options:
+**Config Options:**
 
 **`walls_to_blocks_enable`** - turns on and off this feature, by default set to `true`
 
