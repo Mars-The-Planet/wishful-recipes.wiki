@@ -2,7 +2,7 @@
 
 Automatically generates shapeless recipes that convert two same slabs into their full block variant.
 
-### Config Options:
+#### Config Options:
 
 **`slabs_to_blocks_enable`** - turns on and off this feature, by default set to `true`
 
