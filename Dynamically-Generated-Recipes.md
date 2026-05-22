@@ -48,3 +48,19 @@ Automatically generates recipes that convert wall blocks into their full block v
 **`walls_to_blocks_amount`** - sets how many blocks this crafting recipe yields, by default set to `1`
 
 <img width="375" height="186" alt="java_iR6Acu3r4R" src="https://github.com/user-attachments/assets/b66abd64-583f-4a54-aae5-8f721b95f636" />
+
+
+# Blast Raw Metal Blocks
+
+Dynamicly generates blasting and smelting recipes for full blocks of raw metals.
+
+**Config Options:**
+
+**`blasting_raw_metal_blocks_enable`** - turns on and off generating blasting recipes for raw metal blocks, by default set to `true`
+
+**`blasting_raw_metal_blocks_cookingtime`** - sets how much cooking time it takes to blast a raw metal block, it is doubled for smelting recipes, by default set to `100`
+
+**`smelting_raw_metal_blocks_enable`** - turns on and off generating smelting recipes for raw metal blocks, by default set to `true`
+
+<img width="423" height="285" alt="java_VZV92oVM4p" src="https://github.com/user-attachments/assets/00fab3b4-045b-4e37-850a-428aaf38c1cd" />
+
