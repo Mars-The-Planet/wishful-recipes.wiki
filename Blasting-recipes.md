@@ -41,3 +41,5 @@ Generates blasting recipes set by a list in the config file.
 "minecraft:green_terracotta, minecraft:green_glazed_terracotta, 0.1",
 "minecraft:red_terracotta, minecraft:red_glazed_terracotta, 0.1",
 "minecraft:black_terracotta, minecraft:black_glazed_terracotta, 0.1"```
+
+<img width="447" height="333" alt="java_Qmymn7eN0f" src="https://github.com/user-attachments/assets/9e9ede28-8662-4e8a-8537-4a44a9741fde" />
