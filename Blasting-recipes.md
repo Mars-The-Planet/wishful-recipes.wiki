@@ -21,8 +21,8 @@ Generates blasting recipes set by a list in the config file.
 
 **`extra_blasting_enable`** - turns on and off this feature, by default set to `true`
 
-**`extra_blasting_list`** - lists out all the extra blasting recipes that should be generated, by default set to ```            
-            "minecraft:netherrack, minecraft:nether_brick, 0.1",
+**`extra_blasting_list`** - lists out all the extra blasting recipes that should be generated, by default set to 
+```         "minecraft:netherrack, minecraft:nether_brick, 0.1",
             "minecraft:clay_ball, minecraft:brick, 0.3",
             "minecraft:clay, minecraft:terracotta, 0.35",
             "minecraft:white_terracotta, minecraft:white_glazed_terracotta, 0.1",
