@@ -39,3 +39,12 @@ In recipes for items from a config list, replaces cobblestone with the tag `#min
 ```
 
 <img width="580" height="270" alt="java_Z8xJja09nG" src="https://github.com/user-attachments/assets/97c35738-935f-40bf-8bb3-699588ee87b6" />
+
+
+# Unlock All Recipes
+
+Unlocks the whole recipe book.
+
+**Config options:**
+
+**`unlock_all_recipes`** - turns on and off this feature, by default set to `false`
