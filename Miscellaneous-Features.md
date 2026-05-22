@@ -48,8 +48,3 @@ Unlocks the whole recipe book.
 **Config options:**
 
 **`unlock_all_recipes`** - turns on and off this feature, by default set to `false`
-
-
-# Extra Smelting and Smoking Recipes
-
-Works exactly like extra blasting, but the lists are empty by default.
