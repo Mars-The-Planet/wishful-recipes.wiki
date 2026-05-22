@@ -1,3 +1,5 @@
+You do not need to list out which items these recipes should take in the mod can dynamically detect them.
+
 # Craft Slabs back into Blocks
 
 Automatically generates shapeless recipes that convert two same slabs into their full block variant.
