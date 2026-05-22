@@ -43,5 +43,6 @@ Generates blasting recipes set by a list in the config file.
 "minecraft:red_terracotta, minecraft:red_glazed_terracotta, 0.1",
 "minecraft:black_terracotta, minecraft:black_glazed_terracotta, 0.1"
 ```
+Where the first part of each line sets the input item, the second part sets the output item, and the third part sets the exp yield.
 
 <img width="447" height="333" alt="java_Qmymn7eN0f" src="https://github.com/user-attachments/assets/9e9ede28-8662-4e8a-8537-4a44a9741fde" />
