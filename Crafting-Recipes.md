@@ -1,3 +1,5 @@
+# Crafting Slabs back into Blocks
+
 Automatically generates shapeless recipes that convert two same slabs into their full block variant.
 
 ### Config Options:
