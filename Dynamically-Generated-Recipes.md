@@ -66,3 +66,14 @@ Dynamicly generates blasting and smelting recipes for full blocks of raw metals.
 
 <img width="423" height="285" alt="java_VZV92oVM4p" src="https://github.com/user-attachments/assets/00fab3b4-045b-4e37-850a-428aaf38c1cd" />
 
+
+# Blast Stone Blocks
+
+Adds a blasting recipe for all blocks with a stonecutter and a smelting recipe.
+
+**Config options:**
+
+**`blasting_stone_enable`** - turns on and off this feature, by default set to `true`
+
+<img width="454" height="338" alt="java_boEp3gW0PP" src="https://github.com/user-attachments/assets/ac6276f8-175a-4619-a895-d5a443c03f83" />
+
