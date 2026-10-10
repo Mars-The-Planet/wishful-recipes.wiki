@@ -38,6 +38,11 @@ Automatically generates recipes that convert stair blocks into their full block 
 
 <img width="376" height="187" alt="java_RvON9HPBxM" src="https://github.com/user-attachments/assets/98d63c2e-a17a-4dfc-baed-9b340c84f9fe" />
 
+## Alternative recipe
+
+An alternative pattern for crafting stairs back into blocks. It can be helpful when changing the number of stairs you get from Better Stairs Recipe to not introduce any stairs dupes. It is disabled by default. 
+
+<img width="370" height="180" alt="java_SCbB4DTHqI" src="https://github.com/user-attachments/assets/3a90b4c1-00e9-4cea-81c1-b74742f416dc" />
 
 # Craft Walls back into Blocks
 
@@ -54,7 +59,7 @@ Automatically generates recipes that convert wall blocks into their full block v
 
 # Blast Raw Metal Blocks
 
-Dynamicly generates blasting and smelting recipes for full blocks of raw metals.
+Dynamically generates blasting and smelting recipes for full blocks of raw metals.
 
 **Config options:**
 
