@@ -42,6 +42,12 @@ Automatically generates recipes that convert stair blocks into their full block 
 
 An alternative pattern for crafting stairs back into blocks. It can be helpful when changing the number of stairs you get from Better Stairs Recipe to not introduce any stairs dupes. It is disabled by default. 
 
+**Config options:**
+
+**`alternative_stairs_to_blocks_enable`** - turns on and off this feature, by default set to `false`
+
+**`alternative_stairs_to_blocks_amount`** - sets how many blocks this crafting recipe yields, by default set to `4`
+
 <img width="370" height="180" alt="java_SCbB4DTHqI" src="https://github.com/user-attachments/assets/3a90b4c1-00e9-4cea-81c1-b74742f416dc" />
 
 # Craft Walls back into Blocks
