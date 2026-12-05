@@ -88,3 +88,37 @@ Adds a blasting recipe for all blocks with a stonecutter and a smelting recipe.
 
 <img width="454" height="338" alt="java_boEp3gW0PP" src="https://github.com/user-attachments/assets/ac6276f8-175a-4619-a895-d5a443c03f83" />
 
+
+# Stone is Stone
+
+In recipes for items from a config list, replaces cobblestone with the tag `#minecraft:stone_crafting_materials`, which by default, contains Blackstone, Cobbled Deepslate, and Cobblestone. from a config list, replaces cobblestone with the tag `#minecraft:stone_crafting_materials`, which by default, contains Blackstone, Cobbled Deepslate, and Cobblestone.
+
+**Config options:**
+
+**`use_stone_crafting_materials_enable`** - turns on and off this feature, by default set to `true`
+
+**`use_stone_crafting_materials_list`** - lists out all the items whose recipes should be affected, by default set to 
+``` 
+"minecraft:dispenser",
+"minecraft:dropper",
+"minecraft:lever",
+"minecraft:observer",
+"minecraft:piston"
+```
+
+<img width="580" height="270" alt="java_Z8xJja09nG" src="https://github.com/user-attachments/assets/97c35738-935f-40bf-8bb3-699588ee87b6" />
+
+**Config options:**
+
+**`use_stone_crafting_materials_enable`** - turns on and off this feature, by default set to `true`
+
+**`use_stone_crafting_materials_list`** - lists out all the items whose recipes should be affected, by default set to 
+``` 
+"minecraft:dispenser",
+"minecraft:dropper",
+"minecraft:lever",
+"minecraft:observer",
+"minecraft:piston"
+```
+
+<img width="580" height="270" alt="java_Z8xJja09nG" src="https://github.com/user-attachments/assets/97c35738-935f-40bf-8bb3-699588ee87b6" />
