@@ -48,6 +48,24 @@ Where the first part of each line sets the input item, the second part sets the 
 <img width="447" height="333" alt="java_Qmymn7eN0f" src="https://github.com/user-attachments/assets/9e9ede28-8662-4e8a-8537-4a44a9741fde" />
 
 
-# Extra Smelting and Smoking Recipes
+# Extra Smoking Recipes
 
-Works exactly like extra blasting above, but the lists are empty by default.
+Generates smoking recipes set by a list in the config file.
+
+**Config options:**
+
+**`extra_smoking_enable`** - turns on and off this feature, by default set to `true`
+
+**`extra_smoking_list`** - lists out all the extra smoking recipes that should be generated, by default set to 
+```
+"minecraft:sea_pickle, minecraft:lime_dye, 0.1",
+"minecraft:cactus, minecraft:green_dye, 1",
+"minecraft:chorus_fruit, minecraft:popped_chorus_fruit, 0.1",
+"minecraft:wet_sponge, minecraft:sponge, 0.15"
+```
+Where the first part of each line sets the input item, the second part sets the output item, and the third part sets the exp yield.
+
+
+# Extra Smelting Recipes
+
+Works exactly like extra blasting and smoking above, but the list is empty by default.
