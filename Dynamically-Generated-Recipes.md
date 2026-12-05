@@ -107,18 +107,3 @@ In recipes for items from a config list, replaces cobblestone with the tag `#min
 ```
 
 <img width="580" height="270" alt="java_Z8xJja09nG" src="https://github.com/user-attachments/assets/97c35738-935f-40bf-8bb3-699588ee87b6" />
-
-**Config options:**
-
-**`use_stone_crafting_materials_enable`** - turns on and off this feature, by default set to `true`
-
-**`use_stone_crafting_materials_list`** - lists out all the items whose recipes should be affected, by default set to 
-``` 
-"minecraft:dispenser",
-"minecraft:dropper",
-"minecraft:lever",
-"minecraft:observer",
-"minecraft:piston"
-```
-
-<img width="580" height="270" alt="java_Z8xJja09nG" src="https://github.com/user-attachments/assets/97c35738-935f-40bf-8bb3-699588ee87b6" />
